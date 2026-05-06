@@ -1,0 +1,13 @@
+U001,admin,admin123,Administrator
+U002,john,john123,Customer
+U003,sam,sam123,Scheduler
+U004,mike,mike123,Manager
+U005,yuki,yuki123,Scheduler
+U006,hira,hira123,Customer
+U007,sharmila,sharmila123,Customer
+U008,gita,gita123,Customer
+U010,ryan,ryan,Customer
+U011,yuvan,yuvan123,Customer
+U012,sagar,sagar123,Scheduler
+U013,seema,seema123,Manager
+U014,satya,satya123,Administrator

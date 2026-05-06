@@ -1,0 +1,5 @@
+B001,U002,john,H001,Symphony Hall,Auditorium,2025-03-14,12:00,14:00,600.0,Upcoming
+B002,U002,john,H002,Garden Banquet,Banquet Hall,2026-03-13,20:26,21:25,100.0,Upcoming
+B003,U002,john,H003,Board Room A,Meeting Room,2026-03-28,1:00,22:00,1050.0,Cancelled
+B004,U011,yuvan,H001,Symphony Hall,Auditorium,2026-03-14,19:00,22:00,900.0,Upcoming
+B005,U011,yuvan,H001,Symphony Hall,Auditorium,2026-03-18,12:00,20:00,2400.0,Cancelled

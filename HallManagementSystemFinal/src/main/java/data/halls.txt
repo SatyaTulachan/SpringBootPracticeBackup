@@ -1,0 +1,4 @@
+H001,Symphony Hall,Auditorium,1000,300.0,Available,,,
+H002,Garden Banquet,Banquet Hall,300,100.0,Available,,,
+H003,Board Room A,Meeting Room,30,50.0,Available,,,
+H004,Secret Room,Meeting Room,30,50.0,Unavailable,2026-03-14 20:00,2026-03-14 22:00,
